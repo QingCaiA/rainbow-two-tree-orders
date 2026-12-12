@@ -1,0 +1,16 @@
+K1 join P4 {"apex": [0], "removed": 0, "paths": 1, "common": [[1, 2], [2, 3], [3, 4]], "low": [[1, 2], [2, 3], [3, 4]], "order": "k^(4/3)"}
+K1 join P5 {"apex": [0], "removed": 0, "paths": 2, "common": [[2, 3], [3, 4]], "low": [[2, 3], [3, 4]], "order": "k^(4/3)"}
+K1 join P6 {"apex": [0], "removed": 0, "paths": 3, "common": [[3, 4]], "low": [[3, 4]], "order": "k^(4/3)"}
+K1 join P7 {"apex": [0], "removed": 0, "paths": 4, "common": [], "low": [], "order": "k^(5/4)"}
+two-ended (3,2) {"apex": [0], "removed": 0, "paths": 6, "common": [[2, 3]], "low": [[2, 3]], "order": "k^(4/3)"}
+double star (2,2) {"apex": [0], "removed": 0, "paths": 4, "common": [[1, 2]], "low": [], "order": "k^(5/4)"}
+book with four pages {"apex": [0, 1], "removed": 0, "paths": 0, "common": [], "low": [], "order": "k^(4/3)"}
+P6 squared {"order": "k", "apex": []}
+K4 with one edge subdivided {"order": "k", "apex": []}
+three triangles meeting in sequence {"order": "outside this test"}
+recursive trees 4 vertices [('k^(4/3)', 6)]
+recursive trees 5 vertices [('k^(4/3)', 24)]
+recursive trees 6 vertices [('k^(4/3)', 70), ('k^(5/4)', 50)]
+recursive trees 7 vertices [('k^(4/3)', 148), ('k^(5/4)', 572)]
+recursive trees 8 vertices [('k^(4/3)', 306), ('k^(5/4)', 4734)]
+PASS illustrative checks
