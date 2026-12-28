@@ -1,0 +1,5 @@
+7 edges, weak orders, side indicators and colour matching: {"patterns": 17312, "Gem_noRR": 0, "Book3_noRR": 4, "Gem_RR": 18, "Book3_RR": 10}
+Total labelled trees: 18244
+Pruefer-labelled base trees; disjoint classes in priority order: {"4": {"star": 4, "turn": 12}, "5": {"star": 5, "turn": 60, "handle": 60}, "6": {"star": 6, "turn": 120, "branch": 450, "handle": 720}, "7": {"star": 7, "turn": 210, "branch": 13230, "handle": 3360}}
+Integer payment cases: 4920 power comparisons: 149 budget splits: 447
+PASS independent checks

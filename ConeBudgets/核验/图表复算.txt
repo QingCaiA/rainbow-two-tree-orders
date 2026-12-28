@@ -1,0 +1,1 @@
+PASS 14641 power triples, 3 presets, 3 markers. DOM stub, no visual rendering claim.
