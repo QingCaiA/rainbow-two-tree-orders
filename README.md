@@ -1,3 +1,17 @@
+# Fixed 2-trees and growing rainbow budgets
+
+[中文](README.zh-CN.md)
+
+The fixed-target result classifies 2-trees on at least five vertices by growth rate. The growing-budget study additionally requires a universal vertex and requires all edges across all vertex-disjoint copies to have mutually distinct colours.
+
+| Study | Result and scope |
+| --- | --- |
+| [Fixed targets](#base-results) | Exactly three growth rates occur among fixed 2-trees on at least five vertices. |
+| [Growing budgets](ConeBudgets/README.md) | Let q be a positive integer, k = q¹² and t = 0 (no vertex deletions). For every split m + f = q³ into integers m ≥ 1 (copies) and f ≥ 0 (colour exclusions), the threshold orders as q grows are q¹⁵ for the gem and q¹⁶ for the three-page book. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
 ## [Growing budgets separate the gem and the three-page book in rainbow avoidance](ConeBudgets/README.md)
 
 增长预算下宝石图与三页书的分阶
@@ -8,9 +22,11 @@ This software supplement contains Lean 4.19.0 sources, Chinese mathematical note
 
 [数学报告](ConeBudgets/研究结论.md) · [Verification](ConeBudgets/复核与验收.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-two-tree-orders/tree/50e6d74f98c8a4d3db984a2d5ae6671891903315)
 
----
+</details>
 
-# Rainbow quota thresholds for all fixed 2-trees
+## Base results
+
+**Rainbow quota thresholds for all fixed 2-trees**
 
 [中文说明](README.zh-CN.md) · [Paper and proofs in Chinese](PAPER.md) · [Lean theorem map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Verification](verification/check.txt)
 
